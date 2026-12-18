@@ -1,6 +1,7 @@
 name: VPN or proxy compatibility · VPN 或代理兼容性
 description: Share a successful setup or a limitation with a specific client.
 title: "[Compatibility] "
+labels: ["compatibility"]
 body:
   - type: markdown
     attributes:

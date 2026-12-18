@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Discuss the office profile · 讨论办公场景
+    url: https://github.com/zcofl/LuoShift/discussions/6
+    about: Share what you need to see before switching. 请使用虚构示例，不要公开内网信息。
   - name: Report a vulnerability privately · 私下报告漏洞
     url: https://github.com/zcofl/LuoShift/security/advisories/new
     about: Please keep security details out of public issues. See SECURITY.md if this form is unavailable.

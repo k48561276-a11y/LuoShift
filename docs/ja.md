@@ -1,6 +1,6 @@
 # LuoShift · 利用ガイド
 
-[ホーム](../README.md) · [简体中文](zh-Hans.md) · [繁體中文](zh-Hant.md) · [English](en.md)
+[ホーム](../README.md) · [简体中文](zh-Hans.md) · [繁體中文](zh-Hant.md) · [English](en.md) · [ロードマップ](../ROADMAP.md)
 
 LuoShift は無料のオープンソースのネットワーク管理ツールです。社内システムへの接続には有線 LAN を使いながら、インターネットには Wi-Fi で接続する、といった設定をプロファイルに保存できます。VPN クライアントとアカウントはご自身で用意し、管理を許可された環境でのみお使いください。
 

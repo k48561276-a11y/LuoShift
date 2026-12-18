@@ -1,6 +1,6 @@
 # LuoShift · User guide
 
-[Home](../README.md) · [简体中文](zh-Hans.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md)
+[Home](../README.md) · [简体中文](zh-Hans.md) · [繁體中文](zh-Hant.md) · [日本語](ja.md) · [Roadmap](../ROADMAP.md)
 
 Use profiles to reach work services over private Ethernet while keeping Wi-Fi available for the internet. LuoShift is free and open source. Supply your own networks, VPN clients and accounts. Only change settings or test services you are authorized to manage.
 

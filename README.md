@@ -8,6 +8,8 @@
 
 [简体中文](docs/zh-Hans.md) · [繁體中文](docs/zh-Hant.md) · [English](docs/en.md) · [日本語](docs/ja.md)
 
+[Roadmap · 开源路线图](ROADMAP.md) · [Help shape the preview · 参与讨论](https://github.com/zcofl/LuoShift/discussions/6) · [Share a test result · 反馈兼容性](https://github.com/zcofl/LuoShift/issues/new?template=compatibility.yml)
+
 ![LuoShift for Mac showing an example network profile](docs/media/demo.gif)
 
 [Watch the MP4](https://luoshift.coflhub.com/assets/demo/en/demo.mp4) · Native Mac test screens with sample data. The demo illustrates the interface without changing a live network.

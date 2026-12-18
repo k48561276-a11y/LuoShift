@@ -2,6 +2,14 @@
 
 Useful contributions include VPN compatibility observations, recovery regressions, localized interface improvements and reproducible fixes. Reports in English, 简体中文, 繁體中文 or 日本語 are welcome.
 
+## Choose a contribution · 选择参与方式
+
+- [Open tasks](ROADMAP.md) · Check the latest comments and name the part you want to take. A single language or test case is welcome. 认领前请查看最近留言，注明处理范围。
+- [Compatibility and scenario guide](docs/community-testing.md) · A preview-only report is useful. 只观察过预览也可反馈。
+- [Office profile discussion](https://github.com/zcofl/LuoShift/discussions/6) · Discuss the need before proposing a new interface or changing how privileges, stored profiles or recovery work. 涉及权限、配置格式或恢复逻辑时，请先讨论失败和回退方式。
+
+Use “Refs #number” for partial work. Close a shared issue only when all items are complete. Maintainers review changes to CI, network writes and recovery, and handle signing and publishing. Never include signing credentials in a PR. 部分完成时请关联任务并保留未完成项。签名与发布由维护者负责。
+
 ## Report a compatibility issue
 
 Search [existing issues](https://github.com/zcofl/LuoShift/issues) first. For vulnerabilities use [private reporting](SECURITY.md). Use the [issue forms](https://github.com/zcofl/LuoShift/issues/new/choose) for bugs, compatibility results and feature ideas. Share only what you observed. A useful example is “Mac on Wi-Fi and Ethernet, VPN connected, Keep selected. Preview showed no VPN change. Switch and quit untested.”
